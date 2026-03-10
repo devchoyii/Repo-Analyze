@@ -12,4 +12,5 @@ public class CodeReviewResponse {
     private String summary;
     private List<String> issues;
     private List<String> suggestions;
+    private List<String> questions;
 }

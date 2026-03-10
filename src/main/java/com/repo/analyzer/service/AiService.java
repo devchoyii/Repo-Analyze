@@ -20,7 +20,7 @@ public class AiService {
     private String apiKey;
     private final ObjectMapper objectMapper = new ObjectMapper();
     private static final String SYSTEM_PROMPT = """
-            You are a senior software engineer.
+            You are a senior backend engineer.
 
             Review this repository code and provide:
 
@@ -28,10 +28,13 @@ public class AiService {
             2. List of potential issues
             3. Suggestions for improvement
             4. Code quality evaluation
+            5. Based on the following code, generate 5 interview questions that an interviewer might ask the developer. 
 
             Return JSON with fields:
-            summary, issues, suggestions.
-            
+            summary, issues, suggestions, questions.
+
+            Respond in Korean.
+
             Return ONLY valid JSON without markdown or explanation.
             """;;
 
